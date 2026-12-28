@@ -1,14 +1,14 @@
 context:
   version: "0.30.0"
-  build_number: 0
+  build_number: 1
 
 package:
   name: xtensor-python
   version: ${{ version }}
 
 source:
-    url: https://github.com/xtensor-stack/xtensor-python/archive/${{ version }}.tar.gz
-    sha256: 5c1407937beec8a5b09a93a0a34f75bd7abe65d377200e7b65a7311530fd601b
+  url: https://github.com/xtensor-stack/xtensor-python/archive/${{ version }}.tar.gz
+  sha256: 5c1407937beec8a5b09a93a0a34f75bd7abe65d377200e7b65a7311530fd601b
 
 build:
   number: ${{ build_number }}
